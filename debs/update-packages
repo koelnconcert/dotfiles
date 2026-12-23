@@ -1,2 +1,5 @@
 #!/bin/sh
+for file in *.equivs; do
+  equivs-build $file
+done
 dpkg-scanpackages -m . > Packages
